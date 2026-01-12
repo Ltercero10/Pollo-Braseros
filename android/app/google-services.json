@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "305957417066",
+    "project_id": "pollobrasero-s",
+    "storage_bucket": "pollobrasero-s.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:305957417066:android:a8d2bfdc151b10dcdc1a13",
+        "android_client_info": {
+          "package_name": "com.example.pollobraseros"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI2rdBADX9mpJCwLO6cG32Z0XeOWBioEU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
